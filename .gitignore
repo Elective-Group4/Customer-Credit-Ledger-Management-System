@@ -10,10 +10,6 @@ cclms_react/.vite/
 
 # Environment files
 .env
-.env.*
-*.local
-cclms_react/.env
-cclms_react/.env.*
 
 # Logs
 *.log
